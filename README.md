@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5.svg)](https://make.fun/c/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+[![rank](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/berkahmuse/road1511-berkahmuse/rank.svg)](https://make.fun/c/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+[![reward](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/berkahmuse/road1511-berkahmuse/reward.svg)](https://make.fun/c/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+
 # Road Networks — Fastest Python Shortest Paths (@berkahmuse)
 
 Competition: https://make.fun/c/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5
